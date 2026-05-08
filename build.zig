@@ -4,7 +4,7 @@ pub fn build(b: *std.Build) void {
     const target = b.standardTargetOptions(.{});
     const optimize = b.standardOptimizeOption(.{});
 
-    const lib = b.addExecutable(.{
+    const lib = b.addLibrary(.{
         .name = "specz",
         .linkage = .dynamic,
         .root_module = b.createModule(.{
