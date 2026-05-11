@@ -23,6 +23,12 @@ export fn jl_linear_regression(
 // Conversions
 // = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
 
+const energy = @import("./conversion/energy.zig");
+
+export fn jl_electronvolt_from_nanometer(wavelength: f64) f64 {
+    return energy.electronvoltFromNanometer(wavelength);
+}
+
 const arpes = @import("./conversion/arpes.zig");
 
 export fn jl_momentum_from_angle(

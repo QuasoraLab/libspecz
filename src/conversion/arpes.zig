@@ -1,8 +1,7 @@
 // = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
 // Physical constants
 //
-// These are the same scaled mantissas as in the Julia implementation.
-// With this convention:
+// These are the same scaled mantissas with this convention:
 //
 //   energy      : eV
 //   momentum    : Å^{-1}
