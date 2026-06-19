@@ -29,6 +29,10 @@ export fn jl_electronvolt_from_nanometer(wavelength: f64) f64 {
     return energy.electronvoltFromNanometer(wavelength);
 }
 
+export fn jl_millielectronvolt_from_micrometer(wavelength: f64) f64 {
+    return energy.millielectronvoltFromMicrometer(wavelength);
+}
+
 const arpes = @import("./conversion/arpes.zig");
 
 export fn jl_momentum_from_angle(
